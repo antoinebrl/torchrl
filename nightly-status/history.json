@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:57:33.959371+00:00",
+  "last_updated": "2026-12-27T21:59:24.808829+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
@@ -22,7 +22,7 @@
     {
       "date": "2026-12-27",
       "orchestrator_ran": true,
-      "orchestrator_status": "pending",
+      "orchestrator_status": "queued",
       "orchestrator_url": "https://github.com/antoinebrl/torchrl/actions/runs/52111347134",
       "orchestrator_run_id": 52111347134,
       "workflows": {
