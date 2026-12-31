@@ -1,24 +1,143 @@
 {
-  "last_updated": "2026-12-30T23:25:41.497280+00:00",
+  "last_updated": "2026-12-31T14:09:58.001136+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
       "runs_with_data": 7,
-      "total_workflow_runs": 92,
+      "total_workflow_runs": 94,
       "total_success": 84,
-      "total_failure": 8,
-      "success_rate": 91.3
+      "total_failure": 10,
+      "success_rate": 89.4
     },
     "last_30_days": {
-      "days": 13,
-      "runs_with_data": 7,
-      "total_workflow_runs": 92,
-      "total_success": 84,
-      "total_failure": 8,
-      "success_rate": 91.3
+      "days": 14,
+      "runs_with_data": 8,
+      "total_workflow_runs": 106,
+      "total_success": 96,
+      "total_failure": 10,
+      "success_rate": 90.6
     }
   },
   "history": [
+    {
+      "date": "2026-12-31",
+      "orchestrator_ran": true,
+      "orchestrator_status": "pending",
+      "orchestrator_url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913",
+      "orchestrator_run_id": 52978509913,
+      "workflows": {
+        "test-linux.yml": {
+          "status": "skipped",
+          "conclusion": "skipped",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031675126",
+          "display_name": "Linux Tests"
+        },
+        "test-linux-llm.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031673816",
+          "display_name": "LLM Tests"
+        },
+        "test-linux-habitat.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031673703",
+          "display_name": "Habitat Tests"
+        },
+        "test-linux-tutorials.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031672939",
+          "display_name": "Tutorials Tests"
+        },
+        "test-linux-examples.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031673732",
+          "display_name": "Examples Tests"
+        },
+        "test-linux-sota.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031674655",
+          "display_name": "SOTA Tests"
+        },
+        "test-linux-libs.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031671796",
+          "display_name": "Libs Tests"
+        },
+        "test-windows-optdepts.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031674889",
+          "display_name": "Windows Tests"
+        },
+        "lint.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031672624",
+          "display_name": "Lint"
+        },
+        "docs.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031674856",
+          "display_name": "Documentation"
+        },
+        "benchmarks.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031671135",
+          "display_name": "Benchmarks"
+        },
+        "validate-test-partitioning.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031671612",
+          "display_name": "Test Partitioning"
+        },
+        "nightly_build.yml": {
+          "status": "skipped",
+          "conclusion": "skipped",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031673866",
+          "display_name": "Nightly Build"
+        },
+        "build-wheels-linux.yml": {
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164031673438",
+          "display_name": "Wheels (Linux)"
+        },
+        "build-wheels-m1.yml": {
+          "status": "failure",
+          "conclusion": "failure",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164032403633",
+          "display_name": "Wheels (M1)"
+        },
+        "build-wheels-windows.yml": {
+          "status": "success",
+          "conclusion": "success",
+          "url": "https://github.com/antoinebrl/torchrl/actions/runs/52978509913/job/164033031175",
+          "display_name": "Wheels (Windows)"
+        },
+        "build-wheels-aarch64-linux.yml": {
+          "status": "skipped",
+          "conclusion": null,
+          "url": null,
+          "display_name": "Wheels (Aarch64)"
+        }
+      },
+      "summary": {
+        "total": 17,
+        "success": 12,
+        "failure": 2,
+        "skipped": 3,
+        "other": 0,
+        "success_rate": 85.7
+      }
+    },
     {
       "date": "2026-12-30",
       "orchestrator_ran": true,
