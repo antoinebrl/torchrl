@@ -1,28 +1,28 @@
 {
-  "last_updated": "2027-01-01T14:45:23.331027+00:00",
+  "last_updated": "2027-01-01T23:25:01.994954+00:00",
   "stats": {
     "last_7_days": {
       "days": 7,
       "runs_with_data": 7,
       "total_workflow_runs": 91,
-      "total_success": 84,
-      "total_failure": 7,
-      "success_rate": 92.3
+      "total_success": 83,
+      "total_failure": 8,
+      "success_rate": 91.2
     },
     "last_30_days": {
       "days": 15,
       "runs_with_data": 9,
       "total_workflow_runs": 118,
-      "total_success": 108,
-      "total_failure": 10,
-      "success_rate": 91.5
+      "total_success": 107,
+      "total_failure": 11,
+      "success_rate": 90.7
     }
   },
   "history": [
     {
       "date": "2027-01-01",
       "orchestrator_ran": true,
-      "orchestrator_status": "pending",
+      "orchestrator_status": "queued",
       "orchestrator_url": "https://github.com/antoinebrl/torchrl/actions/runs/53153634152",
       "orchestrator_run_id": 53153634152,
       "workflows": {
@@ -93,8 +93,8 @@
           "display_name": "Benchmarks"
         },
         "validate-test-partitioning.yml": {
-          "status": "success",
-          "conclusion": "success",
+          "status": "failure",
+          "conclusion": "failure",
           "url": "https://github.com/antoinebrl/torchrl/actions/runs/53153634152/job/164598270620",
           "display_name": "Test Partitioning"
         },
@@ -131,11 +131,11 @@
       },
       "summary": {
         "total": 17,
-        "success": 12,
-        "failure": 0,
+        "success": 11,
+        "failure": 1,
         "skipped": 5,
         "other": 0,
-        "success_rate": 100.0
+        "success_rate": 91.7
       }
     },
     {
